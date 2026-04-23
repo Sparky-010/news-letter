@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Join Our Newsletter | devChallenges</title>
+    <meta name="title" content="Join Our Newsletter | devChallenges">
+    <meta name="description" content="Stay updated with our latest weekly collections and exclusive deals. Join our community today!">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://henrydevlab.github.io/join-our-newsletter/">
+    <meta property="og:title" content="Join Our Newsletter | devChallenges">
+    <meta property="og:description" content="Weekly collections and exclusive deals delivered to your inbox.">
+    <meta property="og:image" content="thumbnail.jpg">
+
+    <link rel="icon" href="./favicon.ico" type="image/x-icon" sizes="96x96">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        :root{
+            --color-bg: #ffffff;
+            --color-input-bg: #f9fafb;
+            --color-text-main: #111827;
+            --color-text-muted: #8f939c;
+            --color-primary: #3151d3;
+            --color-primary-hover: #2541b3;
+            --font-family: 'Inter', sans-serif;
+            --shadow-main: 0px 20px 30px 0px rgba(0, 0, 0, 0.03), 0px 8px 12px 0px rgba(0, 0, 0, 0.08);
+        }
+        body{font-family: var(--font-family);}
+        p{color: var(--color-text-muted);}
+        input{outline: none;}
+        ::placeholder{color: var(--color-text-main);}
+    </style>
+</head>
+<body>
+
+    <main class="p-9 h-screen w-screen bg-[var(--color-bg)] text-[var(--color-text-main)] content-center justify-items-center">
+        <img src="./logo.svg" alt="Company Logo" class="logo-icon" aria-hidden="true">
+        
+        <h1 class="font-bold text-2xl my-3">Join our newsletter</h1>
+        
+        <p class="text-center mb-[50px] text-[0.9rem] md:text-[1rem] min-[532px]:w-[460px] min-[1025px]:w-[500px]">
+            Keep up with our latest collections, exclusive deals, and special offers!<br>
+            We introduce a new collection every week, so stay tuned to snag the hottest items just for you.
+        </p>
+
+        <section class="w-full md:w-[490px] mx-auto rounded-[10px] shadow-2xl bg-white p-5">
+            <form class="" action="#" method="POST" aria-label="Newsletter Subscription">
+                <div class="input-group">
+                    <input type="email" class="text-center rounded-[7px] py-2 border border-[var(--color-text-main)] bg-[#d4d5d9] w-full" placeholder="Enter your email address" required aria-required="true"
+                    >
+                </div>
+                <button type="submit" class="rounded-[7px] py-2 my-5 w-full text-white bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] cursor-pointer">Subscribe now</button>
+            </form>
+
+            <p class="text-[0.9rem] md:text-[1rem]">
+                Your email is 100% confidential and won’t send you any spam.
+            </p>
+        </section>
+
+    </main>
+    <div class="text-center text-[0.9rem] md:text-[1.2rem]">
+        Coded by <a href="https://sparky-010.github.io/dev" class="text-purple-500">Ndembeze Kangmoh</a> | Challenge by
+        <a href="https://www.devchallenges.io?ref=challenge" target="_blank">devChallenges.io</a>.
+    </div>
+</body>
+</html>
